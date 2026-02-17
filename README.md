@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔥 Professional & Developer-Focused<br>💻 I’m currently working on scalable backend systems using Node.js<br>🤝 I’m looking to collaborate on SaaS & high-performance APIs<br>🛠 I’m looking for help with system design & distributed architecture<br>📚 I’m currently learning advanced DevOps & cloud scaling<br>💬 Ask me about Node.js, MySQL, MongoDB, Nginx & API optimization<br>⚡ Fun fact: I love optimizing queries more than writing frontend 😄
+💻 I’m currently working on scalable backend systems using Node.js<br>🤝 I’m looking to collaborate on SaaS & high-performance APIs<br>🛠 I’m looking for help with system design & distributed architecture<br>📚 I’m currently learning advanced DevOps & cloud scaling<br>💬 Ask me about Node.js, MySQL, MongoDB, Nginx & API optimization<br>⚡ Fun fact: I love optimizing queries more than writing frontend 😄
 
 
 ## 🌐 Socials:
